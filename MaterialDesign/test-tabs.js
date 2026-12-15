@@ -9,7 +9,7 @@
   'use strict';
 
   // ======== КОНФИГ ========
-  const MENU_URL = 'https://raw.githubusercontent.com/alex009games-cyber/TelegramScriptMenu/refs/heads/main/MaterialDesign/MaterialDesign.js';
+  const MENU_URL = 'https://cdn.jsdelivr.net/gh/alex009games-cyber/TelegramScriptMenu@main/MaterialDesign/MaterialDesign.js';
   const SECRET_KEY = '1234';
   const STORAGE_KEY = 'tm-authed-v1';
 
